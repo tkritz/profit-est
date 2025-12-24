@@ -92,7 +92,7 @@ async function fetchRate() {
     exchangeRate = data.rates.JPY;
     document.getElementById("rate").textContent = exchangeRate.toFixed(2);
   } catch {
-    exchangeRate = 150; // fallback
+    exchangeRate = 156; // fallback
     document.getElementById("rate").textContent = "150 (fallback)";
   }
 }
